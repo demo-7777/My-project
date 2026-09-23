@@ -27,7 +27,8 @@ public class CubeMovement : MonoBehaviour
     }
 
 
-    void Update() {
+    void Update()
+    {
         isGrounded = Physics.Raycast(
             transform.position,
             Vector3.down,
@@ -36,7 +37,7 @@ public class CubeMovement : MonoBehaviour
 
         isCrouching = Input.GetKey(KeyCode.LeftShift);
 
-        if (isCrouching) 
+        if (isCrouching)
         {
             cubeRenderer.material.color = Color.red;
         }
@@ -77,6 +78,6 @@ public class CubeMovement : MonoBehaviour
 
         rb.AddForce(direction * currentMoveForce, ForceMode.Acceleration);
 
-        
+
     }
 }

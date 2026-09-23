@@ -18,8 +18,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CubeMovement.cs",
+              "DocumentMoniker": "C:\\Users\\h703227299\\My project\\Assets\\Scripts\\CubeMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CubeMovement.cs",
+              "ToolTip": "C:\\Users\\h703227299\\My project\\Assets\\Scripts\\CubeMovement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CubeMovement.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAuwFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T16:29:15.077Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
@@ -31,19 +44,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-09-16T16:18:19.146Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "CubeMovement.cs",
-              "DocumentMoniker": "C:\\Users\\h703227299\\My project\\Assets\\Scripts\\CubeMovement.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\CubeMovement.cs",
-              "ToolTip": "C:\\Users\\h703227299\\My project\\Assets\\Scripts\\CubeMovement.cs",
-              "RelativeToolTip": "Assets\\Scripts\\CubeMovement.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-09-14T15:55:32.067Z",
               "EditorCaption": ""
             }
           ]
