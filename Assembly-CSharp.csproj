@@ -60,10 +60,16 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Scripts\CameraMovement.cs" />
+    <Compile Include="Assets\Scripts\TimedSpawner.cs" />
     <Compile Include="Assets\Scripts\CubeMovement.cs" />
+    <Compile Include="Assets\Scripts\SphereSpawner.cs" />
+    <Compile Include="Assets\Scripts\WaveSpawner.cs" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="Assets\Free Low Poly Desert Pack\Materials\Shaders\Vertex_Color_Unlit.shader" />
+    <None Include="Assets\Free Low Poly Desert Pack\Materials\Shaders\Vertex_Color_Basic.shader" />
     <None Include="Assets\ModularHousePack1\Art\Shaders\StandardDoubleSide.shader" />
+    <None Include="Assets\Free Low Poly Desert Pack\Materials\Shaders\Water_Low_Poly_Basic.shader" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">
