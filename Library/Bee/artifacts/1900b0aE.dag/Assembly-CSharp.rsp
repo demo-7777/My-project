@@ -355,6 +355,7 @@
 "Assets/Scripts/CameraMovement.cs"
 "Assets/Scripts/CubeMovement.cs"
 "Assets/Scripts/CubeMovement2.cs"
+"Assets/Scripts/JumpBomb.cs"
 "Assets/Scripts/SphereSpawner.cs"
 "Assets/Scripts/TimedSpawner.cs"
 "Assets/Scripts/WaveSpawner.cs"
