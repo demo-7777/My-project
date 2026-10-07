@@ -69,7 +69,6 @@ public class CubeMovement2 : MonoBehaviour
         right.Normalize();
 
         Vector3 direction = (forward * z + right * x).normalized;
-
         Vector3 targetVelocity = direction * maxSpeed;
 
         if (isCrouching)
