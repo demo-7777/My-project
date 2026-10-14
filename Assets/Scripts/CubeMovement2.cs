@@ -51,7 +51,7 @@ public class CubeMovement2 : MonoBehaviour
             rb.AddForce(Vector3.up * jumpForce, ForceMode.Impulse);
         }
 
-        Debug.Log(rb.velocity);
+        //Debug.Log(rb.velocity);
     }
 
     void FixedUpdate()

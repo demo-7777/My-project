@@ -10,7 +10,7 @@ public class Coin : MonoBehaviour
     }
 
     void OnTriggerEnter(Collider other) {
-        if (other.CompareTag("PLAYER")) {
+        if (other.CompareTag("Player")) {
             Debug.Log("Collected " + value + " POINTS");
             Destroy(gameObject);
         }

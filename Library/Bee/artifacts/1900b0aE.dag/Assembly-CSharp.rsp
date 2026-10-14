@@ -362,6 +362,8 @@
 "Assets/Scripts/CurrieScripts/RigidbodyMover.cs"
 "Assets/Scripts/CurrieScripts/SphereSpawner.cs"
 "Assets/Scripts/DashBomb.cs"
+"Assets/Scripts/ENEMY/Charge.cs"
+"Assets/Scripts/ENEMY/ENEMY_STATS.cs"
 "Assets/Scripts/JumpBomb.cs"
 "Assets/Scripts/TimedSpawner.cs"
 "Assets/Scripts/WaveSpawner.cs"

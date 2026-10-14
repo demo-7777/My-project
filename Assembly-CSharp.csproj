@@ -63,8 +63,10 @@
     <Compile Include="Assets\Scripts\JumpBomb.cs" />
     <Compile Include="Assets\Scripts\TimedSpawner.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\AddTrigger.cs" />
+    <Compile Include="Assets\Scripts\ENEMY\ENEMY_STATS.cs" />
     <Compile Include="Assets\Scripts\DashBomb.cs" />
     <Compile Include="Assets\Scripts\CubeMovement.cs" />
+    <Compile Include="Assets\Scripts\ENEMY\Charge.cs" />
     <Compile Include="Assets\Scripts\CubeMovement2.cs" />
     <Compile Include="Assets\Scripts\WaveSpawner.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\Coin.cs" />
