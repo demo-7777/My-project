@@ -59,19 +59,23 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\2022.3.45f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\Scripts\CurrieScripts\CustomSkyboxLoader.cs" />
     <Compile Include="Assets\Scripts\CameraMovement.cs" />
     <Compile Include="Assets\Scripts\JumpBomb.cs" />
     <Compile Include="Assets\Scripts\TimedSpawner.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\AddTrigger.cs" />
     <Compile Include="Assets\Scripts\ENEMY\ENEMY_STATS.cs" />
     <Compile Include="Assets\Scripts\DashBomb.cs" />
+    <Compile Include="Assets\Scripts\TPzone.cs" />
     <Compile Include="Assets\Scripts\CubeMovement.cs" />
     <Compile Include="Assets\Scripts\ENEMY\Charge.cs" />
     <Compile Include="Assets\Scripts\CubeMovement2.cs" />
     <Compile Include="Assets\Scripts\WaveSpawner.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\Coin.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\SphereSpawner.cs" />
+    <Compile Include="Assets\Scripts\CurrieScripts\ProceduralSkyboxAdjuster.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\ChaseTarget.cs" />
+    <Compile Include="Assets\Scripts\CurrieScripts\SkyboxChanger.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\MovingPlatform.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\RigidbodyMover.cs" />
   </ItemGroup>
