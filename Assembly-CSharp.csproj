@@ -70,6 +70,8 @@
     <Compile Include="Assets\Scripts\CurrieScripts\Cameras\MultiCameraManager.cs" />
     <Compile Include="Assets\Scripts\ENEMY\ENEMY_STATS.cs" />
     <Compile Include="Assets\Scripts\DashBomb.cs" />
+    <Compile Include="Assets\Scripts\Player_HP.cs" />
+    <Compile Include="Assets\Scripts\CurrieScripts\ArticulationBody\RoboticArmController.cs" />
     <Compile Include="Assets\Scripts\CubeMovement.cs" />
     <Compile Include="Assets\Scripts\ENEMY\Charge.cs" />
     <Compile Include="Assets\Scripts\CubeMovement2.cs" />

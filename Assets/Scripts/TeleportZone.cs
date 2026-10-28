@@ -19,6 +19,7 @@ For a kill floor, make the Box Collider wide and thin underneath the playable ar
 public class TeleportZone : MonoBehaviour
 {
     public Vector3 teleportPosition;
+    public Vector3 teleportRotation;
 
     private void OnTriggerEnter(Collider other)
     {
@@ -27,6 +28,7 @@ public class TeleportZone : MonoBehaviour
             Rigidbody rb = other.GetComponent<Rigidbody>();
 
             other.transform.position = teleportPosition;
+            other.transform.eulerAngles = teleportRotation;
 
             if (rb != null)
             {
