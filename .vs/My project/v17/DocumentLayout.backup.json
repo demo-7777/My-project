@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\h703227299\\My project\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\h703227299\\My project\\Assets\\Scripts\\SphereSpawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\SphereSpawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\h703227299\\My project\\Assets\\Scripts\\CurrieScripts\\MovingPlatform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\CurrieScripts\\MovingPlatform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -31,6 +35,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "SphereSpawner.cs",
+              "DocumentMoniker": "C:\\Users\\h703227299\\My project\\Assets\\Scripts\\SphereSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SphereSpawner.cs",
+              "ToolTip": "C:\\Users\\h703227299\\My project\\Assets\\Scripts\\SphereSpawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SphereSpawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-12T16:21:49.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "MovingPlatform.cs",
               "DocumentMoniker": "C:\\Users\\h703227299\\My project\\Assets\\Scripts\\CurrieScripts\\MovingPlatform.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\CurrieScripts\\MovingPlatform.cs",
@@ -43,7 +60,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "OnTriggerEnter.cs",
               "DocumentMoniker": "C:\\Users\\h703227299\\My project\\Assets\\Scripts\\CurrieScripts\\OnTriggerEnter.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\CurrieScripts\\OnTriggerEnter.cs",
@@ -54,7 +71,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "CubeMovement.cs",
               "DocumentMoniker": "C:\\Users\\h703227299\\My project\\Assets\\Scripts\\CubeMovement.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\CubeMovement.cs",
@@ -66,7 +83,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "CameraMovement.cs",
               "DocumentMoniker": "C:\\Users\\h703227299\\My project\\Assets\\Scripts\\CameraMovement.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\CameraMovement.cs",
