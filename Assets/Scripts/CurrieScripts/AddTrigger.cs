@@ -12,7 +12,10 @@ public class AddTrigger : MonoBehaviour
     }
 
     void OnTriggerEnter(Collider other) {
-        Debug.Log(other.gameObject.name + " has entered trigger zone.");
+        if (other.gameObject.name == "PLAYER") {
+            Debug.Log(other.gameObject.name + " has entered trigger zone.");
+            
+        }
     }
 
 }

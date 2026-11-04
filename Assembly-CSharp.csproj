@@ -60,8 +60,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Scripts\CurrieScripts\CustomSkyboxLoader.cs" />
-    <Compile Include="Assets\Scripts\CameraMovement.cs" />
-    <Compile Include="Assets\Scripts\JumpBomb.cs" />
+    <Compile Include="Assets\Terrain\CreateTileAdjacent.cs" />
     <Compile Include="Assets\Scripts\TimedSpawner.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\Cameras\SmoothCameraTracking.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\joints hinges connections\WeldOnCollision.cs" />
@@ -70,22 +69,24 @@
     <Compile Include="Assets\Scripts\CurrieScripts\Cameras\DynamicCameraTracking.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\Cameras\MultiCameraManager.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\joints hinges connections\Door.cs" />
+    <Compile Include="Assets\Scripts\PLAYER\CameraMovement.cs" />
     <Compile Include="Assets\Scripts\ENEMY\ENEMY_STATS.cs" />
-    <Compile Include="Assets\Scripts\DashBomb.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\joints hinges connections\BungeeCord.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\joints hinges connections\SpinningWheel.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\ArticulationBody\RoboticArmController.cs" />
-    <Compile Include="Assets\Scripts\CubeMovement.cs" />
     <Compile Include="Assets\Scripts\ENEMY\Charge.cs" />
-    <Compile Include="Assets\Scripts\CubeMovement2.cs" />
+    <Compile Include="Assets\Scripts\PLAYER\CubeMovement2.cs" />
     <Compile Include="Assets\Scripts\TeleportZone.cs" />
     <Compile Include="Assets\Scripts\WaveSpawner.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\Coin.cs" />
+    <Compile Include="Assets\Scripts\PLAYER\DashBomb.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\SphereSpawner.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\joints hinges connections\SlidingDoor.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\ProceduralSkyboxAdjuster.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\ChaseTarget.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\SkyboxChanger.cs" />
+    <Compile Include="Assets\Scripts\PLAYER\CubeMovement.cs" />
+    <Compile Include="Assets\Scripts\PLAYER\JumpBomb.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\MovingPlatform.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\RigidbodyMover.cs" />
   </ItemGroup>
