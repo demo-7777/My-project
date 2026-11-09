@@ -8,7 +8,9 @@ public class CubeMovement2 : MonoBehaviour
     private Rigidbody rb;
 
     public float groundCheckDistance = 0.6f;
-    private bool isGrounded;
+    private bool isGrounded = false;
+    private float groundCheckRadius = 0.3f;
+    private float groundCheckOffset = 0.55f;
 
     public float crouchMoveMultiplier = 0.4f;
     public bool isCrouching;
@@ -29,11 +31,12 @@ public class CubeMovement2 : MonoBehaviour
 
     void Update()
     {
-        isGrounded = Physics.Raycast(
-            transform.position,
-            Vector3.down,
-            groundCheckDistance
-            );
+        Vector3 groundCheckPosition =
+        transform.position + Vector3.down * groundCheckOffset;
+        isGrounded = Physics.CheckSphere(
+            groundCheckPosition,
+            groundCheckRadius
+        );
 
         isCrouching = Input.GetKey(KeyCode.LeftShift);
 
