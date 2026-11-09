@@ -9,8 +9,8 @@ public class CubeMovement2 : MonoBehaviour
 
     public float groundCheckDistance = 0.6f;
     private bool isGrounded = false;
-    private float groundCheckRadius = 0.3f;
-    private float groundCheckOffset = 0.55f;
+    //private float groundCheckRadius = 0.3f;
+    //private float groundCheckOffset = 0.55f;
 
     public float crouchMoveMultiplier = 0.4f;
     public bool isCrouching;
@@ -31,11 +31,18 @@ public class CubeMovement2 : MonoBehaviour
 
     void Update()
     {
+        /*
         Vector3 groundCheckPosition =
         transform.position + Vector3.down * groundCheckOffset;
         isGrounded = Physics.CheckSphere(
             groundCheckPosition,
-            groundCheckRadius
+            groundCheckRadius  
+        );
+        */
+        isGrounded = Physics.Raycast(
+            transform.position,
+            Vector3.down,
+            groundCheckDistance
         );
 
         isCrouching = Input.GetKey(KeyCode.LeftShift);
@@ -52,6 +59,7 @@ public class CubeMovement2 : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
         {
             rb.AddForce(Vector3.up * jumpForce, ForceMode.Impulse);
+            Debug.Log("Jump Allowed");
         }
 
         //Debug.Log(rb.velocity);
