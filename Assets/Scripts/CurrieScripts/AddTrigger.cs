@@ -14,7 +14,7 @@ public class AddTrigger : MonoBehaviour
     void OnTriggerEnter(Collider other) {
         if (other.gameObject.name == "PLAYER") {
             Debug.Log(other.gameObject.name + " has entered trigger zone.");
-            
+            Destroy(gameObject);
         }
     }
 

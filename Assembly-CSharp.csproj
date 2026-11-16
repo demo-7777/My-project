@@ -61,7 +61,10 @@
   <ItemGroup>
     <Compile Include="Assets\Scripts\CurrieScripts\CustomSkyboxLoader.cs" />
     <Compile Include="Assets\Terrain\CreateTileAdjacent.cs" />
+    <Compile Include="Assets\Scripts\CurrieScripts\coin\OrbitStar.cs" />
+    <Compile Include="Assets\Scripts\CurrieScripts\tower\PhysicsRotate.cs" />
     <Compile Include="Assets\Scripts\TimedSpawner.cs" />
+    <Compile Include="Assets\Scripts\CurrieScripts\coin\SpinObject.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\Cameras\SmoothCameraTracking.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\joints hinges connections\WeldOnCollision.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\AddTrigger.cs" />
@@ -72,12 +75,16 @@
     <Compile Include="Assets\Scripts\PLAYER\CameraMovement.cs" />
     <Compile Include="Assets\Scripts\ENEMY\ENEMY_STATS.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\joints hinges connections\BungeeCord.cs" />
+    <Compile Include="Assets\Scripts\PLAYER\MouseLook.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\joints hinges connections\SpinningWheel.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\ArticulationBody\RoboticArmController.cs" />
+    <Compile Include="Assets\Scripts\CurrieScripts\tower\SpinTop.cs" />
+    <Compile Include="Assets\Scripts\CurrieScripts\tower\SmartTower.cs" />
     <Compile Include="Assets\Scripts\ENEMY\Charge.cs" />
     <Compile Include="Assets\Scripts\PLAYER\CubeMovement2.cs" />
     <Compile Include="Assets\Scripts\TeleportZone.cs" />
     <Compile Include="Assets\Scripts\WaveSpawner.cs" />
+    <Compile Include="Assets\Scripts\CurrieScripts\tower\TowerAim.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\Coin.cs" />
     <Compile Include="Assets\Scripts\PLAYER\DashBomb.cs" />
     <Compile Include="Assets\Scripts\ENEMY\MoveTo.cs" />
