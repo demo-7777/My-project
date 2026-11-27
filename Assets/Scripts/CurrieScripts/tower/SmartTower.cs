@@ -3,8 +3,8 @@ using UnityEngine;
 public class SmartTower : MonoBehaviour
 {
     [Header("References")]
-    [SerializeField] private transform target;
-    [SerializeField] private transform barrelPivot; // child: pitches
+    [SerializeField] private Transform target;
+    [SerializeField] private Transform barrelPivot; // child: pitches
         // up/down
     
     [Header("Rotation")]
@@ -25,7 +25,7 @@ public class SmartTower : MonoBehaviour
         Vector3 flatDirection = target.position - transform.position;
         flatDirection.y = 0f; // keep level, no tilting the base
 
-        if (flatDirecction != Vector3.zero) {
+        if (flatDirection != Vector3.zero) {
             Quaternion desiredYaw = Quaternion.LookRotation(flatDirection);
             transform.rotation = Quaternion.Slerp(
                 transform.rotation,
@@ -37,7 +37,8 @@ public class SmartTower : MonoBehaviour
 
         if (barrelPivot != null) {
             Vector3 localDir = barrelPivot.InverseTransformPoint(target.position);
-            float desiredPitch = -Mathf.Clamp(desiredPitch, minPitch, maxPitch);
+            float desiredPitch = -Mathf.Atan2(localDir.y, localDir.z)*Mathf.Rad2Deg;
+            desiredPitch = Mathf.Clamp(desiredPitch, minPitch, maxPitch);
 
             float currentPitch = barrelPivot.localEulerAngles.x;
             // Convert from unity's 0-360 range to -180..180

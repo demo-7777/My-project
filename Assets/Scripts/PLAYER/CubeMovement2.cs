@@ -7,10 +7,7 @@ public class CubeMovement2 : MonoBehaviour
 
     private Rigidbody rb;
 
-    public float groundCheckDistance = 0.6f;
-    private bool isGrounded = false;
-    //private float groundCheckRadius = 0.3f;
-    //private float groundCheckOffset = 0.55f;
+    private bool isGrounded;
 
     public float crouchMoveMultiplier = 0.4f;
     public bool isCrouching;
@@ -39,11 +36,7 @@ public class CubeMovement2 : MonoBehaviour
             groundCheckRadius  
         );
         */
-        isGrounded = Physics.Raycast(
-            transform.position,
-            Vector3.down,
-            groundCheckDistance
-        );
+        //isGrounded = CheckGrounded();
 
         isCrouching = Input.GetKey(KeyCode.LeftShift);
 
@@ -108,4 +101,25 @@ public class CubeMovement2 : MonoBehaviour
 
 
     }
+
+    void OnCollisionStay(Collision collision)
+    {
+        isGrounded = false;
+
+        foreach (ContactPoint contact in collision.contacts)
+        {
+            // A mostly upward facing surface counts as ground
+            if (Vector3.Dot(contact.normal, Vector3.up) > 0.7f)
+            {
+                isGrounded = true;
+                return;
+            }
+        }
+    }
+
+    void OnCollisionExit(Collision collision)
+    {
+        isGrounded = false;
+    }
+
 }

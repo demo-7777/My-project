@@ -384,6 +384,8 @@
 "Assets/Scripts/ENEMY/Charge.cs"
 "Assets/Scripts/ENEMY/ENEMY_STATS.cs"
 "Assets/Scripts/ENEMY/MoveTo.cs"
+"Assets/Scripts/Objects/Platform.cs"
+"Assets/Scripts/Objects/SpinningPlatform.cs"
 "Assets/Scripts/PLAYER/CameraMovement.cs"
 "Assets/Scripts/PLAYER/CubeMovement.cs"
 "Assets/Scripts/PLAYER/CubeMovement2.cs"
