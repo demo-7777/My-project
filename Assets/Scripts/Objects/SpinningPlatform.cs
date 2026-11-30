@@ -33,7 +33,7 @@ public class SpinningPlatform : MonoBehaviour
 
             Quaternion playerDeltaRotation =
                 Quaternion.AngleAxis(
-                    rotationSpeed * 1.08 * Time.fixedDeltaTime,
+                    rotationSpeed * (float)1.08 * Time.fixedDeltaTime,
                     rotationAxis.normalized
                 );
             playerRb.MoveRotation(playerDeltaRotation * playerRb.rotation);
