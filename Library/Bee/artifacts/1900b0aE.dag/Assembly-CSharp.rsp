@@ -385,6 +385,7 @@
 "Assets/Scripts/ENEMY/Charge.cs"
 "Assets/Scripts/ENEMY/ENEMY_STATS.cs"
 "Assets/Scripts/ENEMY/MoveTo.cs"
+"Assets/Scripts/Level Loading/LevelDoor.cs"
 "Assets/Scripts/Objects/ContinuousRotatingPlatform.cs"
 "Assets/Scripts/Objects/flips/FlipPanel.cs"
 "Assets/Scripts/Objects/flips/FlipPanelManager.cs"

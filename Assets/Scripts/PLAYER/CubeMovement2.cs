@@ -8,6 +8,7 @@ public class CubeMovement2 : MonoBehaviour
     private Rigidbody rb;
 
     private bool isGrounded;
+    public float groundStickForce = 20f;
 
     public float crouchMoveMultiplier = 0.4f;
     public bool isCrouching;
