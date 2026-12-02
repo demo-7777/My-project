@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{32C3BDE6-E125-3128-82C1-25D0441455A3}</ProjectGuid>
+    <ProjectGuid>{71812AFC-F4F3-29DB-1B2C-2470684F2D99}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Assembly-CSharp</AssemblyName>
@@ -55,6 +55,7 @@
     <UnityVersion>2022.3.45f1</UnityVersion>
   </PropertyGroup>
   <ItemGroup>
+    <Analyzer Include="C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\Microsoft\Visual Studio Tools for Unity\Analyzers\Microsoft.Unity.Analyzers.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\2022.3.45f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.SourceGenerators.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\2022.3.45f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
   </ItemGroup>
@@ -66,10 +67,12 @@
     <Compile Include="Assets\Scripts\CurrieScripts\tower\PhysicsRotate.cs" />
     <Compile Include="Assets\Scripts\TimedSpawner.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\coin\SpinObject.cs" />
+    <Compile Include="Assets\Scripts\Objects\flips\FlipPanelManager.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\Cameras\SmoothCameraTracking.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\joints hinges connections\WeldOnCollision.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\CubeRender\CubeRenderer.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\AddTrigger.cs" />
+    <Compile Include="Assets\Scripts\Objects\flips\FlipPanel.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\Cameras\CameraPIP.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\Cameras\DynamicCameraTracking.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\Cameras\MultiCameraManager.cs" />
@@ -85,6 +88,7 @@
     <Compile Include="Assets\Scripts\CurrieScripts\tower\SpinTop.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\tower\SmartTower.cs" />
     <Compile Include="Assets\Scripts\ENEMY\Charge.cs" />
+    <Compile Include="Assets\Scripts\Objects\ContinuousRotatingPlatform.cs" />
     <Compile Include="Assets\Scripts\PLAYER\CubeMovement2.cs" />
     <Compile Include="Assets\Scripts\TeleportZone.cs" />
     <Compile Include="Assets\Scripts\WaveSpawner.cs" />

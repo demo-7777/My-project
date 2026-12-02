@@ -53,6 +53,10 @@ public class CubeMovement2 : MonoBehaviour
         {
             rb.AddForce(Vector3.up * jumpForce, ForceMode.Impulse);
             Debug.Log("Jump Allowed");
+            if (FlipPanelManager.Instance != null)
+            {
+                FlipPanelManager.Instance.FlipAll();
+            }
         }
 
         //Debug.Log(rb.velocity);
