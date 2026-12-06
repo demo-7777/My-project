@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class AddTrigger : MonoBehaviour
 {
@@ -14,12 +15,23 @@ public class AddTrigger : MonoBehaviour
         sphereCol.isTrigger = true;
     }
 
+    /*
     void OnTriggerEnter(Collider other) {
         if (other.gameObject.name == "PLAYER") {
             Debug.Log(other.gameObject.name + " has entered trigger zone.");
             Destroy(gameObject);
             other.transform.position = teleportPosition;
             other.transform.eulerAngles = teleportRotation;
+        }
+    }
+    */
+    void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.name == "PLAYER")
+        {
+            Debug.Log(other.gameObject.name + " has entered trigger zone.");
+
+            SceneManager.LoadScene("Hub World");
         }
     }
 

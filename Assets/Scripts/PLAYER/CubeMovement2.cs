@@ -52,6 +52,8 @@ public class CubeMovement2 : MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
         {
+            isGrounded = false;
+            
             rb.AddForce(Vector3.up * jumpForce, ForceMode.Impulse);
             Debug.Log("Jump Allowed");
             if (FlipPanelManager.Instance != null)
