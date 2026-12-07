@@ -81,6 +81,7 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextSelector_A.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\joints hinges connections\WeldOnCollision.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\CubeRender\CubeRenderer.cs" />
+    <Compile Include="Assets\Scripts\Hub\LevelPortalStatus.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark01_UGUI.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\SimpleScript.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark04.cs" />
@@ -138,8 +139,9 @@
     <Compile Include="Assets\Scripts\CurrieScripts\SkyboxChanger.cs" />
     <Compile Include="Assets\Scripts\PLAYER\CubeMovement.cs" />
     <Compile Include="Assets\Scripts\PLAYER\JumpBomb.cs" />
-    <Compile Include="Assets\Scripts\CurrieScripts\MovingPlatform.cs" />
+    <Compile Include="Assets\Scripts\EditorResetProgress.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextInfoDebugTool.cs" />
+    <Compile Include="Assets\Scripts\CurrieScripts\MovingPlatform.cs" />
     <Compile Include="Assets\Scripts\CurrieScripts\RigidbodyMover.cs" />
   </ItemGroup>
   <ItemGroup>
