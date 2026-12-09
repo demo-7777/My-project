@@ -17,6 +17,9 @@ public class CubeMovement2 : MonoBehaviour
 
     public float maxSpeed = 8f;
 
+    public float groundGraceTime = 0.1f;
+    private float lastGroundedTime = -1f;
+
 
     void Start()
     {
@@ -50,12 +53,18 @@ public class CubeMovement2 : MonoBehaviour
             cubeRenderer.material.color = normalColor;
         }
 
-        if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
+        if (
+            Input.GetKeyDown(KeyCode.Space) &&
+            Time.time - lastGroundedTime <= groundGraceTime
+        )
         {
             isGrounded = false;
-            
+            lastGroundedTime = -1f;
+
             rb.AddForce(Vector3.up * jumpForce, ForceMode.Impulse);
+
             Debug.Log("Jump Allowed");
+
             if (FlipPanelManager.Instance != null)
             {
                 FlipPanelManager.Instance.FlipAll();
@@ -115,10 +124,10 @@ public class CubeMovement2 : MonoBehaviour
 
         foreach (ContactPoint contact in collision.contacts)
         {
-            // A mostly upward facing surface counts as ground
             if (Vector3.Dot(contact.normal, Vector3.up) > 0.7f)
             {
                 isGrounded = true;
+                lastGroundedTime = Time.time;
                 return;
             }
         }
