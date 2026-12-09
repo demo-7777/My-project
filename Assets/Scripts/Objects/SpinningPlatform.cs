@@ -4,7 +4,8 @@ public class SpinningPlatform : MonoBehaviour
 {
     public Vector3 rotationAxis = Vector3.up;
     public float rotationSpeed = 45f;
-    //public float playerRotationMultiplier = 1.08f;
+
+    public bool rotatePlayerCamera = true;
 
     private Rigidbody rb;
     private Rigidbody playerRb;
@@ -28,15 +29,24 @@ public class SpinningPlatform : MonoBehaviour
         {
             Vector3 offset = playerRb.position - rb.position;
             Vector3 rotatedOffset = deltaRotation * offset;
-            Vector3 newPlayerPosition = rb.position + rotatedOffset;
+
+            Vector3 newPlayerPosition =
+                rb.position + rotatedOffset;
+
             playerRb.MovePosition(newPlayerPosition);
 
-            Quaternion playerDeltaRotation =
-                Quaternion.AngleAxis(
-                    rotationSpeed * (float)1.08 * Time.fixedDeltaTime,
-                    rotationAxis.normalized
+            if (rotatePlayerCamera)
+            {
+                Quaternion playerDeltaRotation =
+                    Quaternion.AngleAxis(
+                        rotationSpeed * 1.08f * Time.fixedDeltaTime,
+                        rotationAxis.normalized
+                    );
+
+                playerRb.MoveRotation(
+                    playerDeltaRotation * playerRb.rotation
                 );
-            playerRb.MoveRotation(playerDeltaRotation * playerRb.rotation);
+            }
         }
     }
 
