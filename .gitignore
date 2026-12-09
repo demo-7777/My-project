@@ -5,16 +5,30 @@
 [Bb]uild/
 [Bb]uilds/
 [Ll]ogs/
-UserSettings/
+[Uu]ser[Ss]ettings/
 
-# IDE files
+# Memory captures
+[Mm]emoryCaptures/
+
+# Asset store tools
+/[Aa]ssets/AssetStoreTools*
+
+# IDE / editor files
 .vs/
+.vscode/
 .idea/
+
 *.csproj
 *.sln
-*.user
 *.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
 
-# OS junk
+# OS files
 .DS_Store
 Thumbs.db
+
+# Crash reports
+sysinfo.txt
